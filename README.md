@@ -4,6 +4,7 @@ Benchmarks and cost models for small dense Lindblad propagation on CPUs, GPUs,
 and an FPGA. The sizes are the ones near-term transmon control uses: d = 3, 9,
 and 27.
 
+Paper: J. Comput. Phys. 571, 115648 (2027), https://doi.org/10.1016/j.jcp.2026.115648
 Preprint: https://arxiv.org/abs/2603.18052
 
 ## What the repository contains
@@ -142,12 +143,17 @@ pip install -r reference/requirements.txt
 ## Citation
 
 ```bibtex
-@misc{malarchick2026lindblad,
-  title  = {Cache Hierarchy and Vectorization Analysis of Lindblad Master Equation
-             Simulation for Near-Term Quantum Control},
-  author = {Malarchick, Rylan},
-  year   = {2026},
-  note   = {arXiv preprint, arXiv:2603.18052}
+@article{malarchick2027lindblad,
+  title         = {Hardware-Aware Performance Characterization of Small Dense
+                   {Lindblad} Propagation for Near-Term Quantum Control},
+  author        = {Malarchick, Rylan},
+  journal       = {Journal of Computational Physics},
+  volume        = {571},
+  pages         = {115648},
+  year          = {2027},
+  doi           = {10.1016/j.jcp.2026.115648},
+  eprint        = {2603.18052},
+  archivePrefix = {arXiv}
 }
 ```
 
