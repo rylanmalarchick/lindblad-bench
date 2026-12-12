@@ -43,8 +43,8 @@ transmons with leakage) it is 729×729.
 
 The working sets are about 1.5 KB, 105 KB, and 8.3 MB. These sizes sit on the
 L1, L2, and L3 boundaries of current CPUs. At these sizes cache placement,
-thread fork/join cost, kernel launch cost, and transfer latency decide the
-result, not peak arithmetic rate.
+thread fork/join cost, kernel launch cost, and transfer latency are most decisive
+for results, rather than peak arithmetic rate.
 
 ## Build
 
